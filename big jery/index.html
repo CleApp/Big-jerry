@@ -1,0 +1,2228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prophetic Jubilee | Birthday Celebration</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-gold: #FFD700;
+            --secondary-gold: #FFF8DC;
+            --deep-blue: #0A1931;
+            --navy-blue: #1A2C5B;
+            --light-blue: #2A4B8C;
+            --accent-purple: #6A11CB;
+            --cream-white: #FFFEF2;
+            --light-gray: #F5F7FA;
+            --text-dark: #1E1E1E;
+            --text-light: #FFFFFF;
+            --transition-slow: 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+            --transition-medium: 0.5s ease;
+            --transition-fast: 0.3s ease;
+            --shadow-soft: 0 10px 30px rgba(10, 25, 49, 0.1);
+            --shadow-gold: 0 0 40px rgba(255, 215, 0, 0.3);
+            --gallery-gradient: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(106, 17, 203, 0.1));
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--deep-blue);
+            color: var(--text-light);
+            overflow-x: hidden;
+            line-height: 1.7;
+            background-image: 
+                radial-gradient(circle at 5% 10%, rgba(255, 215, 0, 0.03) 0%, transparent 20%),
+                radial-gradient(circle at 95% 90%, rgba(106, 17, 203, 0.03) 0%, transparent 20%);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Marcellus', serif;
+            font-weight: 400;
+            color: var(--text-light);
+        }
+
+        .playfair-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Background Elements */
+        .bg-animation {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            overflow: hidden;
+        }
+
+        .floating-element {
+            position: absolute;
+            border-radius: 50%;
+            background: radial-gradient(circle, var(--primary-gold), transparent);
+            opacity: 0.05;
+            animation: float 20s infinite linear;
+        }
+
+        .star {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: var(--primary-gold);
+            border-radius: 50%;
+            opacity: 0.5;
+            animation: twinkle 3s infinite alternate;
+        }
+
+        /* Navigation - Responsive */
+        .nav-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(10, 25, 49, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .logo {
+            font-family: 'Marcellus', serif;
+            font-size: clamp(1.3rem, 4vw, 1.8rem);
+            color: var(--primary-gold);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            white-space: nowrap;
+        }
+
+        .logo-icon {
+            color: var(--primary-gold);
+            animation: gentleGlow 3s infinite alternate;
+        }
+
+        /* Mobile Navigation */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--primary-gold);
+            font-size: 1.8rem;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: clamp(15px, 3vw, 30px);
+        }
+
+        .nav-link {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            position: relative;
+            padding: 8px 0;
+            font-size: clamp(0.9rem, 2vw, 1rem);
+            transition: var(--transition-fast);
+            white-space: nowrap;
+        }
+
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gold);
+            transition: var(--transition-medium);
+        }
+
+        .nav-link:hover {
+            color: var(--primary-gold);
+        }
+
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        /* Hero Section - Enhanced Responsiveness */
+        #hero {
+            min-height: 100vh;
+            height: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            padding: 80px 5% 60px;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            width: 100%;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-title {
+            font-size: clamp(2.2rem, 8vw, 4.5rem);
+            line-height: 1.2;
+            margin-bottom: clamp(20px, 4vw, 30px);
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+            max-width: 100%;
+            word-wrap: break-word;
+            hyphens: auto;
+        }
+
+        .hero-title span {
+            display: block;
+            font-size: clamp(1.5rem, 5vw, 3rem);
+            color: var(--secondary-gold);
+            margin-top: clamp(10px, 3vw, 15px);
+            font-family: 'Playfair Display', serif;
+            line-height: 1.3;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 3.5vw, 1.5rem);
+            color: var(--secondary-gold);
+            margin-bottom: clamp(30px, 6vw, 50px);
+            max-width: min(800px, 90%);
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .hero-cta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: clamp(15px, 3vw, 20px);
+            justify-content: center;
+            margin-top: clamp(20px, 4vw, 40px);
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .cta-button {
+            padding: clamp(12px, 3vw, 18px) clamp(25px, 5vw, 40px);
+            font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: var(--transition-medium);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex: 1;
+            min-width: 200px;
+            max-width: 300px;
+            text-align: center;
+        }
+
+        .cta-primary {
+            background: linear-gradient(135deg, var(--primary-gold), #FFC107);
+            color: var(--deep-blue);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: var(--primary-gold);
+            border: 2px solid var(--primary-gold);
+        }
+
+        .cta-secondary:hover {
+            background: rgba(255, 215, 0, 0.1);
+            transform: translateY(-5px);
+        }
+
+        /* Scroll Indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: var(--primary-gold);
+            font-size: 1.8rem;
+            animation: bounce 2s infinite;
+            cursor: pointer;
+            z-index: 10;
+        }
+
+        /* Countdown Section - Responsive */
+        #countdown {
+            background: linear-gradient(135deg, var(--navy-blue), var(--deep-blue));
+            padding: clamp(60px, 10vw, 100px) 5%;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: clamp(40px, 8vw, 80px);
+            position: relative;
+            padding: 0 10px;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 6vw, 3.2rem);
+            color: var(--primary-gold);
+            margin-bottom: clamp(15px, 3vw, 20px);
+            position: relative;
+            display: inline-block;
+            line-height: 1.2;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: clamp(60px, 15vw, 100px);
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--primary-gold), transparent);
+        }
+
+        .section-subtitle {
+            font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+            color: var(--secondary-gold);
+            max-width: min(700px, 90%);
+            margin: 0 auto;
+            opacity: 0.8;
+            line-height: 1.5;
+        }
+
+        .countdown-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: clamp(20px, 4vw, 30px);
+            padding: clamp(40px, 6vw, 80px) clamp(20px, 4vw, 60px);
+            border: 1px solid rgba(255, 215, 0, 0.1);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+        }
+
+        .timer-display {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: clamp(15px, 3vw, 30px);
+            margin-bottom: clamp(30px, 6vw, 60px);
+        }
+
+        .time-card {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: clamp(15px, 3vw, 20px);
+            padding: clamp(25px, 4vw, 40px) clamp(15px, 2vw, 20px);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 215, 0, 0.1);
+            transition: var(--transition-medium);
+        }
+
+        .time-card:hover {
+            background: rgba(255, 215, 0, 0.1);
+            transform: translateY(-10px);
+            border-color: var(--primary-gold);
+        }
+
+        .time-value {
+            font-size: clamp(2.5rem, 7vw, 4.5rem);
+            font-weight: 700;
+            color: var(--primary-gold);
+            font-family: 'Marcellus', serif;
+            line-height: 1;
+            margin-bottom: clamp(5px, 1vw, 10px);
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+        }
+
+        .time-label {
+            font-size: clamp(0.8rem, 2vw, 1.2rem);
+            color: var(--secondary-gold);
+            text-transform: uppercase;
+            letter-spacing: clamp(1px, 0.5vw, 2px);
+            font-weight: 500;
+        }
+
+        .countdown-message {
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(106, 17, 203, 0.1));
+            border-radius: clamp(15px, 3vw, 20px);
+            padding: clamp(25px, 4vw, 50px);
+            text-align: center;
+            border-left: 5px solid var(--primary-gold);
+        }
+
+        .message-title {
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            color: var(--primary-gold);
+            margin-bottom: clamp(15px, 3vw, 20px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: clamp(8px, 2vw, 15px);
+            flex-wrap: wrap;
+        }
+
+        .message-content {
+            font-size: clamp(1rem, 2.5vw, 1.3rem);
+            line-height: 1.6;
+            color: var(--secondary-gold);
+        }
+
+        /* =============================================== */
+        /* ENHANCED GALLERY SECTION - UPDATED STYLING */
+        /* =============================================== */
+        #gallery {
+            background: linear-gradient(135deg, var(--deep-blue), var(--navy-blue));
+            padding: clamp(80px, 12vw, 140px) 5%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #gallery:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gallery-gradient);
+            opacity: 0.1;
+            z-index: 1;
+        }
+
+        .gallery-header {
+            text-align: center;
+            margin-bottom: clamp(50px, 8vw, 90px);
+            position: relative;
+            z-index: 2;
+        }
+
+        .gallery-title {
+            font-size: clamp(2.2rem, 7vw, 3.5rem);
+            color: var(--primary-gold);
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .gallery-title:after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--primary-gold), transparent);
+        }
+
+        .gallery-subtitle {
+            font-size: clamp(1rem, 3vw, 1.3rem);
+            color: var(--secondary-gold);
+            max-width: 700px;
+            margin: 30px auto 0;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        /* Gallery Navigation */
+        .gallery-nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+            z-index: 2;
+            position: relative;
+        }
+
+        .gallery-filter {
+            padding: 12px 28px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 215, 0, 0.2);
+            color: var(--secondary-gold);
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition-medium);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .gallery-filter:hover {
+            background: rgba(255, 215, 0, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .gallery-filter.active {
+            background: linear-gradient(135deg, var(--primary-gold), #FFC107);
+            color: var(--deep-blue);
+            border-color: var(--primary-gold);
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        /* Modern Gallery Grid */
+        .gallery-grid-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+            gap: 35px;
+            margin-bottom: 60px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 420px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            transition: var(--transition-medium);
+            cursor: pointer;
+            border: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: var(--shadow-gold);
+            border-color: var(--primary-gold);
+        }
+
+        .gallery-item-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+
+        .gallery-item:hover .gallery-item-image {
+            transform: scale(1.1);
+        }
+
+        /* Enhanced Overlay */
+        .gallery-item-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 40px 30px 30px;
+            background: linear-gradient(180deg, transparent 0%, rgba(10, 25, 49, 0.95) 70%);
+            transform: translateY(30px);
+            opacity: 0;
+            transition: var(--transition-slow);
+        }
+
+        .gallery-item:hover .gallery-item-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .gallery-item-category {
+            display: inline-block;
+            padding: 6px 18px;
+            background: rgba(255, 215, 0, 0.2);
+            color: var(--primary-gold);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+
+        .gallery-item-title {
+            font-size: 1.5rem;
+            color: var(--text-light);
+            margin-bottom: 10px;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .gallery-item-description {
+            font-size: 0.95rem;
+            color: var(--secondary-gold);
+            opacity: 0.9;
+            line-height: 1.5;
+        }
+
+        /* Gallery Icon */
+        .gallery-item-icon {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-gold);
+            font-size: 1.3rem;
+            opacity: 0;
+            transform: translateY(-20px);
+            transition: var(--transition-medium);
+            z-index: 3;
+        }
+
+        .gallery-item:hover .gallery-item-icon {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Gallery Pagination */
+        .gallery-pagination {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 50px;
+        }
+
+        .gallery-page-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 215, 0, 0.2);
+            color: var(--secondary-gold);
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transition-medium);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gallery-page-btn:hover {
+            background: rgba(255, 215, 0, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .gallery-page-btn.active {
+            background: linear-gradient(135deg, var(--primary-gold), #FFC107);
+            color: var(--deep-blue);
+            border-color: var(--primary-gold);
+        }
+
+        /* Gallery Load More */
+        .gallery-load-more {
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .load-more-btn {
+            padding: 15px 45px;
+            background: transparent;
+            border: 2px solid var(--primary-gold);
+            color: var(--primary-gold);
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition-medium);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .load-more-btn:hover {
+            background: rgba(255, 215, 0, 0.1);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.2);
+        }
+
+        /* Gallery Lightbox */
+        .gallery-lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+        }
+
+        .lightbox-image {
+            max-width: 100%;
+            max-height: 80vh;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -50px;
+            right: 0;
+            background: none;
+            border: none;
+            color: var(--primary-gold);
+            font-size: 2.5rem;
+            cursor: pointer;
+            transition: var(--transition-fast);
+        }
+
+        .lightbox-close:hover {
+            transform: scale(1.2);
+        }
+
+        .lightbox-caption {
+            text-align: center;
+            margin-top: 20px;
+            color: var(--text-light);
+            font-size: 1.2rem;
+        }
+
+        /* Message Section - Responsive */
+        #message {
+            background: linear-gradient(135deg, var(--navy-blue), var(--light-blue));
+            padding: clamp(60px, 10vw, 120px) 5%;
+        }
+
+        .message-wrapper {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+            gap: clamp(30px, 6vw, 60px);
+            align-items: center;
+        }
+
+        .message-image {
+            border-radius: clamp(15px, 3vw, 20px);
+            overflow: hidden;
+            box-shadow: var(--shadow-gold);
+            order: 2;
+        }
+
+        .message-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition-slow);
+        }
+
+        .message-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .message-content {
+            padding: clamp(20px, 3vw, 30px);
+            order: 1;
+        }
+
+        .message-text {
+            font-size: clamp(0.95rem, 2.5vw, 1.2rem);
+            line-height: 1.7;
+            color: var(--secondary-gold);
+            margin-bottom: clamp(20px, 4vw, 30px);
+        }
+
+        .highlight {
+            color: var(--primary-gold);
+            font-weight: 600;
+            position: relative;
+            display: inline-block;
+        }
+
+        .highlight:after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: var(--primary-gold);
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.5s ease;
+        }
+
+        .highlight:hover:after {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+
+        /* Quotes Section - Responsive */
+        #quotes {
+            background: linear-gradient(135deg, var(--deep-blue), var(--navy-blue));
+            padding: clamp(60px, 10vw, 120px) 5%;
+        }
+
+        .quotes-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+            gap: clamp(25px, 5vw, 40px);
+        }
+
+        .quote-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: clamp(15px, 3vw, 20px);
+            padding: clamp(25px, 4vw, 40px);
+            position: relative;
+            border: 1px solid rgba(255, 215, 0, 0.1);
+            transition: var(--transition-medium);
+        }
+
+        .quote-card:hover {
+            background: rgba(255, 215, 0, 0.05);
+            transform: translateY(-10px);
+            border-color: var(--primary-gold);
+        }
+
+        .quote-icon {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            color: var(--primary-gold);
+            margin-bottom: clamp(15px, 3vw, 20px);
+            opacity: 0.7;
+        }
+
+        .quote-text {
+            font-size: clamp(1rem, 3vw, 1.4rem);
+            line-height: 1.5;
+            font-style: italic;
+            color: var(--secondary-gold);
+            margin-bottom: clamp(15px, 3vw, 25px);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .quote-reference {
+            color: var(--primary-gold);
+            font-weight: 600;
+            text-align: right;
+            font-size: clamp(0.9rem, 2vw, 1rem);
+        }
+
+        /* Blessing Section - Responsive */
+        #blessing {
+            background: linear-gradient(135deg, var(--light-blue), var(--accent-purple));
+            text-align: center;
+            padding: clamp(60px, 10vw, 120px) 5%;
+        }
+
+        .blessing-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: clamp(20px, 4vw, 30px);
+            padding: clamp(40px, 6vw, 80px) clamp(20px, 4vw, 60px);
+            border: 1px solid rgba(255, 215, 0, 0.2);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .blessing-container:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.1) 0%, transparent 70%);
+            z-index: -1;
+        }
+
+        .blessing-icon {
+            font-size: clamp(2.5rem, 7vw, 4rem);
+            color: var(--primary-gold);
+            margin-bottom: clamp(20px, 4vw, 30px);
+            animation: gentleGlow 3s infinite alternate;
+        }
+
+        .blessing-title {
+            font-size: clamp(1.8rem, 5vw, 2.8rem);
+            color: var(--primary-gold);
+            margin-bottom: clamp(25px, 5vw, 40px);
+            line-height: 1.3;
+        }
+
+        .blessing-text {
+            font-size: clamp(1rem, 3vw, 1.4rem);
+            line-height: 1.7;
+            color: var(--secondary-gold);
+            margin-bottom: clamp(25px, 5vw, 40px);
+        }
+
+        /* Footer - Responsive */
+        footer {
+            background: var(--deep-blue);
+            padding: clamp(40px, 8vw, 80px) 5% clamp(20px, 4vw, 40px);
+            text-align: center;
+            border-top: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .footer-love {
+            font-size: clamp(1.5rem, 5vw, 2.5rem);
+            color: var(--primary-gold);
+            margin-bottom: clamp(20px, 4vw, 30px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: clamp(10px, 3vw, 20px);
+            flex-wrap: wrap;
+        }
+
+        .footer-heart {
+            color: #FF6B8B;
+            animation: heartbeat 1.5s infinite;
+        }
+
+        .footer-signature {
+            font-size: clamp(1rem, 3vw, 1.4rem);
+            color: var(--secondary-gold);
+            margin-top: clamp(15px, 3vw, 20px);
+            font-family: 'Playfair Display', serif;
+            line-height: 1.5;
+        }
+
+        .copyright {
+            margin-top: clamp(30px, 6vw, 50px);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: clamp(0.8rem, 2vw, 0.9rem);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: clamp(20px, 4vw, 30px);
+            line-height: 1.6;
+        }
+
+        /* Music Player - Responsive */
+        .music-player {
+            position: fixed;
+            bottom: clamp(15px, 3vw, 40px);
+            right: clamp(15px, 3vw, 40px);
+            z-index: 1000;
+        }
+
+        .music-btn {
+            width: clamp(50px, 10vw, 70px);
+            height: clamp(50px, 10vw, 70px);
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-gold), #FFC107);
+            color: var(--deep-blue);
+            border: none;
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition-medium);
+            box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+        }
+
+        .music-btn:hover {
+            transform: scale(1.1) rotate(15deg);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .music-btn.active {
+            animation: pulse 2s infinite;
+        }
+
+        /* Animations */
+        @keyframes float {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            100% { transform: translate(100px, 100px) rotate(360deg); }
+        }
+
+        @keyframes twinkle {
+            0% { opacity: 0.2; }
+            100% { opacity: 0.8; }
+        }
+
+        @keyframes gentleGlow {
+            0% { 
+                text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+                transform: scale(1);
+            }
+            100% { 
+                text-shadow: 0 0 30px rgba(255, 215, 0, 0.7);
+                transform: scale(1.05);
+            }
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            5% { transform: scale(1.2); }
+            10% { transform: scale(1); }
+            15% { transform: scale(1.3); }
+            20% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(255, 215, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0); }
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            40% {
+                transform: translateX(-50%) translateY(-10px);
+            }
+            60% {
+                transform: translateX(-50%) translateY(-5px);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Responsive Design - Mobile First */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                height: 100vh;
+                width: 80%;
+                max-width: 300px;
+                background: rgba(10, 25, 49, 0.98);
+                backdrop-filter: blur(20px);
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 30px;
+                transition: right 0.4s ease;
+                z-index: 1000;
+                padding: 80px 20px;
+            }
+
+            .nav-links.active {
+                right: 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .mobile-menu-btn.active i {
+                transform: rotate(90deg);
+            }
+
+            .nav-overlay {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.5);
+                z-index: 999;
+            }
+
+            .nav-overlay.active {
+                display: block;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .cta-button {
+                min-width: 100%;
+                max-width: 100%;
+            }
+
+            .message-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .message-image {
+                order: 1;
+            }
+
+            .message-content {
+                order: 2;
+            }
+
+            /* Gallery Mobile Responsive */
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+                gap: 25px;
+            }
+
+            .gallery-item {
+                height: 350px;
+            }
+
+            .gallery-nav {
+                gap: 10px;
+            }
+
+            .gallery-filter {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .timer-display {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .time-card {
+                padding: 20px 10px;
+            }
+            
+            .hero-title span {
+                display: inline;
+            }
+            
+            .footer-love {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            /* Gallery Small Mobile */
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .gallery-item {
+                height: 300px;
+            }
+            
+            .gallery-item-title {
+                font-size: 1.3rem;
+            }
+            
+            .gallery-item-overlay {
+                padding: 25px 20px 20px;
+            }
+        }
+
+        @media (max-width: 320px) {
+            .timer-display {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-title {
+                font-size: 1.8rem;
+            }
+            
+            .hero-title span {
+                font-size: 1.3rem;
+            }
+            
+            .section-title {
+                font-size: 1.6rem;
+            }
+            
+            .gallery-title {
+                font-size: 1.8rem;
+            }
+        }
+
+        /* Touch Device Optimizations */
+        @media (hover: none) and (pointer: coarse) {
+            .time-card:hover,
+            .gallery-item:hover,
+            .quote-card:hover {
+                transform: none;
+            }
+            
+            .time-card:active,
+            .gallery-item:active,
+            .quote-card:active {
+                transform: translateY(-5px);
+            }
+            
+            .highlight:after {
+                display: none;
+            }
+            
+            .gallery-item-overlay {
+                opacity: 1;
+                transform: translateY(0);
+                background: linear-gradient(180deg, transparent 0%, rgba(10, 25, 49, 0.85) 70%);
+            }
+        }
+
+        /* High Contrast Mode Support */
+        @media (prefers-contrast: high) {
+            :root {
+                --primary-gold: #FFD700;
+                --secondary-gold: #FFFFFF;
+                --deep-blue: #000000;
+                --navy-blue: #000033;
+            }
+            
+            .nav-container {
+                background: #000000;
+            }
+            
+            .gallery-item {
+                border: 2px solid var(--primary-gold);
+            }
+        }
+
+        /* Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            
+            .floating-element,
+            .star,
+            .music-btn.active,
+            .footer-heart,
+            .scroll-indicator,
+            .gallery-item-icon {
+                animation: none;
+            }
+        }
+
+        /* Landscape Optimizations */
+        @media (max-height: 600px) and (orientation: landscape) {
+            #hero {
+                min-height: 120vh;
+                padding-top: 100px;
+            }
+            
+            .hero-title {
+                font-size: clamp(1.8rem, 5vh, 3rem);
+            }
+            
+            .hero-title span {
+                font-size: clamp(1.3rem, 4vh, 2rem);
+            }
+            
+            .hero-subtitle {
+                margin-bottom: 30px;
+            }
+            
+            .hero-cta {
+                margin-top: 20px;
+            }
+            
+            .gallery-item {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation" id="bgAnimation"></div>
+    
+    <!-- Navigation -->
+    <nav class="nav-container">
+        <div class="logo">
+            <i class="fas fa-crown logo-icon"></i>
+            <span>BIG JERRY</span>
+        </div>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <div class="nav-links" id="navLinks">
+            <a href="#hero" class="nav-link">Home</a>
+            <a href="#countdown" class="nav-link">Countdown</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#message" class="nav-link">Message</a>
+            <a href="#blessing" class="nav-link">Blessing</a>
+        </div>
+        
+        <div class="nav-overlay" id="navOverlay"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">
+                A Prophetic Jubilee
+                <span>Celebrating My Brother, Mentor & Spiritual Father</span>
+            </h1>
+            <p class="hero-subtitle">
+                Honoring a life that echoes through eternity, shaping destinies and revealing 
+                the Father's heart. Your journey inspires, your wisdom guides, your love transforms.
+            </p>
+            <div class="hero-cta">
+                <a href="#countdown" class="cta-button cta-primary">
+                    <i class="fas fa-clock"></i> View Countdown
+                </a>
+                <a href="#message" class="cta-button cta-secondary">
+                    <i class="fas fa-heart"></i> Read Tribute
+                </a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator" id="scrollIndicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section id="countdown">
+        <div class="section-header">
+            <h2 class="section-title">Countdown to a specail day</h2>
+            <p class="section-subtitle">December 24th, 2025 • Your Year of Divine Release & Restoration</p>
+        </div>
+        
+        <div class="countdown-container">
+            <div class="timer-display">
+                <div class="time-card">
+                    <div class="time-value" id="days">00</div>
+                    <div class="time-label">Days</div>
+                </div>
+                <div class="time-card">
+                    <div class="time-value" id="hours">00</div>
+                    <div class="time-label">Hours</div>
+                </div>
+                <div class="time-card">
+                    <div class="time-value" id="minutes">00</div>
+                    <div class="time-label">Minutes</div>
+                </div>
+                <div class="time-card">
+                    <div class="time-value" id="seconds">00</div>
+                    <div class="time-label">Seconds</div>
+                </div>
+            </div>
+            
+            <div class="countdown-message">
+                <h3 class="message-title">
+                    <i class="fas fa-star"></i>
+                    <span id="messageTitle">Prophetic Countdown Blessing</span>
+                </h3>
+                <p class="message-content" id="messageText">
+                    As we count down to your special day, may each moment bring you closer to divine encounters and prophetic fulfillment. The clock ticks toward your year of Jubilee!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============================================== -->
+    <!-- ENHANCED GALLERY SECTION -->
+    <!-- =============================================== -->
+    <section id="gallery">
+        <div class="gallery-header">
+            <h2 class="gallery-title">Moments of Glory</h2>
+            <p class="gallery-subtitle">A visual journey through prophetic ministry, spiritual fatherhood, and cherished memories</p>
+        </div>
+        
+        <!-- Gallery Navigation -->
+        <div class="gallery-nav">
+            <button class="gallery-filter active" data-filter="all">All Moments</button>
+            <button class="gallery-filter" data-filter="prophetic">Prophetic Ministry</button>
+            <button class="gallery-filter" data-filter="spiritual">Spiritual Guidance</button>
+            <button class="gallery-filter" data-filter="family">Family Moments</button>
+            <button class="gallery-filter" data-filter="worship">Worship & Prayer</button>
+        </div>
+        
+        <!-- Gallery Grid -->
+        <div class="gallery-grid-container">
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Row 1 -->
+                <div class="gallery-item" data-category="prophetic">
+                    <img src="IMG_20251222_125510.jpg" alt="Prophetic Ministry" class="gallery-item-image">
+                    <div class="gallery-item-icon">
+                        <i class="fas fa-expand-alt"></i>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Prophetic Ministry</span>
+                        <h3 class="gallery-item-title">Voice of Revelation</h3>
+                        <p class="gallery-item-description">Speaking divine truth with authority and grace, releasing heaven's perspective on earth.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="spiritual">
+                    <img src="IMG_20251222_125630.jpg" alt="Spiritual Fatherhood" class="gallery-item-image">
+                    <div class="gallery-item-icon">
+                        <i class="fas fa-expand-alt"></i>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Spiritual Fatherhood</span>
+                        <h3 class="gallery-item-title">Guiding Light</h3>
+                        <p class="gallery-item-description">Mentoring with wisdom, patience, and unconditional love that transforms lives.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="family">
+                    <img src="IMG_20251222_125737.jpg" alt="Family Celebration" class="gallery-item-image">
+                    <div class="gallery-item-icon">
+                        <i class="fas fa-expand-alt"></i>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Family Moments</span>
+                        <h3 class="gallery-item-title">Joyful Connections</h3>
+                        <p class="gallery-item-description">Celebrating life's precious moments with loved ones, creating memories that last forever.</p>
+                    </div>
+                </div>
+                
+                <!-- Row 2 -->
+                <div class="gallery-item" data-category="worship">
+                    <img src="IMG_20251222_125558.jpg" alt="Worship & Prayer" class="gallery-item-image">
+                    <div class="gallery-item-icon">
+                        <i class="fas fa-expand-alt"></i>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Worship & Prayer</span>
+                        <h3 class="gallery-item-title">Divine Encounter</h3>
+                        <p class="gallery-item-description">In the secret place, where heaven meets earth and transformation begins.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="prophetic">
+                    <img src="IMG_20251222_125914.jpg" alt="Prophetic Gathering" class="gallery-item-image">
+                    <div class="gallery-item-icon">
+                        <i class="fas fa-expand-alt"></i>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Prophetic Ministry</span>
+                        <h3 class="gallery-item-title">Gathering of Eagles</h3>
+                        <p class="gallery-item-description">Where prophets gather, destinies are shaped, and nations are transformed.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="spiritual">
+                    <img src="IMG_20251222_125856.jpg" alt="Teaching Moment" class="gallery-item-image">
+                    <div class="gallery-item-icon">
+                        <i class="fas fa-expand-alt"></i>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Spiritual Guidance</span>
+                        <h3 class="gallery-item-title">Wisdom Impartation</h3>
+                        <p class="gallery-item-description">Teaching with clarity and depth, unlocking understanding in hungry hearts.</p>
+                    </div>
+                </div>
+                
+                <!-- Row 3 -->
+                <div class="gallery-item" data-category="family">
+                    <img src="IMG_20251222_125814.jpg" alt="Celebration" class="gallery-item-image">
+                    <div class="gallery-item-icon">
+                        <i class="fas fa-expand-alt"></i>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Family Moments</span>
+                        <h3 class="gallery-item-title">Birthday Joy</h3>
+                        <p class="gallery-item-description">Celebrating another year of life, love, and divine purpose fulfilled.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="worship">
+                    <img src="IMG_20251222_125357.jpg" alt="Prayer Gathering" class="gallery-item-image">
+                    <div class="gallery-item-icon">
+                        <i class="fas fa-expand-alt"></i>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Worship & Prayer</span>
+                        <h3 class="gallery-item-title">Altar of Prayer</h3>
+                        <p class="gallery-item-description">Where intercession meets heaven's throne and miracles are birthed.</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="prophetic">
+                    <img src="IMG_20251222_125448.jpg" alt="Prophetic Declaration" class="gallery-item-image">
+                    <div class="gallery-item-icon">
+                        <i class="fas fa-expand-alt"></i>
+                    </div>
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Prophetic Ministry</span>
+                        <h3 class="gallery-item-title">Declaration of Destiny</h3>
+                        <p class="gallery-item-description">Speaking forth God's purpose with boldness and divine accuracy.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="gallery-pagination">
+                <button class="gallery-page-btn active">1</button>
+                <button class="gallery-page-btn">2</button>
+                <button class="gallery-page-btn">3</button>
+            </div>
+            
+            <!-- Load More -->
+            <div class="gallery-load-more">
+                <button class="load-more-btn">
+                    <i class="fas fa-plus"></i> Load More Memories
+                </button>
+            </div>
+        </div>
+        
+        <!-- Lightbox -->
+        <div class="gallery-lightbox" id="lightbox">
+            <div class="lightbox-content">
+                <button class="lightbox-close" id="lightboxClose">
+                    <i class="fas fa-times"></i>
+                </button>
+                <img src="" alt="" class="lightbox-image" id="lightboxImage">
+                <div class="lightbox-caption" id="lightboxCaption"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Section -->
+    <section id="message">
+        <div class="section-header">
+            <h2 class="section-title">Heartfelt Tribute</h2>
+            <p class="section-subtitle">Words from a grateful heart</p>
+        </div>
+        
+        <div class="message-wrapper">
+            <div class="message-image">
+                <img src="IMG_20251222_125937.jpg" 
+                     alt="Spiritual Father">
+            </div>
+            
+            <div class="message-content">
+                <div class="message-text">
+                    <p>To my brother, my prophet, my spiritual father—your life is a living epistle of God's faithfulness. From the moment you embraced the prophetic calling, you've carried it with <span class="highlight">humility, integrity, and profound love</span> for those under your spiritual covering.</p>
+                    
+                    <p>As a <span class="highlight">prophet</span>, you've spoken life into barren places and brought clarity to confusion. Your discernment has been a shield, and your prayers have moved mountains I couldn't climb alone.</p>
+                    
+                    <p>As a <span class="highlight">brother</span>, you've been my confidant, my cheerleader, and my safe place. Through seasons of joy and trials, your steadfast presence has been an anchor.</p>
+                    
+                    <p>As a <span class="highlight">second father</span>, you've modeled divine fatherhood—patient, wise, generous, and unwavering. You've filled gaps I didn't know existed and shown me a reflection of heavenly love through earthly relationship.</p>
+                    
+                    <p>On this special day, I honor the man you are and the legacy you're building. May this year bring you deeper revelation, greater joy, and abundant harvest from every seed you've sown.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quotes Section -->
+    <section id="quotes">
+        <div class="section-header">
+            <h2 class="section-title">Prophetic Declarations</h2>
+            <p class="section-subtitle">Eternal truths that shape our journey</p>
+        </div>
+        
+        <div class="quotes-container">
+            <div class="quote-card">
+                <div class="quote-icon">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+                <p class="quote-text">
+                    "The Spirit of the Lord is upon me, because He has anointed me to preach good news to the poor. He has sent me to proclaim freedom for the prisoners and recovery of sight for the blind, to set the oppressed free."
+                </p>
+                <p class="quote-reference">Luke 4:18</p>
+            </div>
+            
+            <div class="quote-card">
+                <div class="quote-icon">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+                <p class="quote-text">
+                    "A true prophet doesn't just see the future; they see the present through heaven's eyes and speak accordingly, releasing divine perspective into earthly situations."
+                </p>
+                <p class="quote-reference">Prophetic Wisdom</p>
+            </div>
+            
+            <div class="quote-card">
+                <div class="quote-icon">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+                <p class="quote-text">
+                    "Instead of your shame you will receive a double portion, and instead of disgrace you will rejoice in your inheritance. And so you will inherit a double portion in your land."
+                </p>
+                <p class="quote-reference">Isaiah 61:7</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blessing Section -->
+    <section id="blessing">
+        <div class="section-header">
+            <h2 class="section-title">Jubilee Blessing</h2>
+            <p class="section-subtitle">A prophetic prayer for your new season</p>
+        </div>
+        
+        <div class="blessing-container">
+            <div class="blessing-icon">
+                <i class="fas fa-hands-praying"></i>
+            </div>
+            <h3 class="blessing-title">The Year of Jubilee</h3>
+            <div class="blessing-text">
+                <p>I declare over you, my brother and spiritual father, that this birthday marks the beginning of your personal Jubilee year! May every spiritual debt be cancelled, every stolen inheritance restored, and every captive thought set free.</p>
+                
+                <p>May you return to divine assignments with fresh anointing and walk in double portion blessings. May your prophetic voice carry the sound of Jubilee, releasing nations, families, and individuals into their God-ordained destiny.</p>
+                
+                <p>May health, joy, and prosperity follow you all the days of your life, and may you dwell in the house of the Lord forever. Happy Jubilee Birthday!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-love">
+                <i class="fas fa-heart footer-heart"></i>
+                With Eternal Love & Honor
+                <i class="fas fa-heart footer-heart"></i>
+            </div>
+            <p class="footer-signature">To my brother, prophet, and spiritual father — you are deeply cherished</p>
+            <div class="copyright">
+                <p>Celebrating the Year of Jubilee • December 24th, 2025</p>
+                <p>© <span id="current-year"></span> A Prophetic Tribute • Created with Love</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Music Player -->
+    <div class="music-player">
+        <button class="music-btn" id="musicToggle">
+            <i class="fas fa-music"></i>
+        </button>
+        <audio id="backgroundMusic" loop>
+            <source src="SHINE FORTH - Apostle Arome Osayi.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        
+        // Create background animation
+        function createBackgroundAnimation() {
+            const container = document.getElementById('bgAnimation');
+            
+            // Create floating elements
+            for (let i = 0; i < 20; i++) {
+                const element = document.createElement('div');
+                element.classList.add('floating-element');
+                
+                const size = Math.random() * 200 + 50;
+                const posX = Math.random() * 100;
+                const posY = Math.random() * 100;
+                const duration = Math.random() * 30 + 20;
+                
+                element.style.width = `${size}px`;
+                element.style.height = `${size}px`;
+                element.style.left = `${posX}%`;
+                element.style.top = `${posY}%`;
+                element.style.animationDuration = `${duration}s`;
+                
+                container.appendChild(element);
+            }
+            
+            // Create stars
+            for (let i = 0; i < 50; i++) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+                
+                const posX = Math.random() * 100;
+                const posY = Math.random() * 100;
+                const delay = Math.random() * 5;
+                const duration = Math.random() * 2 + 1;
+                
+                star.style.left = `${posX}%`;
+                star.style.top = `${posY}%`;
+                star.style.animationDelay = `${delay}s`;
+                star.style.animationDuration = `${duration}s`;
+                
+                container.appendChild(star);
+            }
+        }
+        
+        // Enhanced Gallery Functionality
+        function initializeGallery() {
+            const galleryGrid = document.getElementById('galleryGrid');
+            const filterButtons = document.querySelectorAll('.gallery-filter');
+            const pageButtons = document.querySelectorAll('.gallery-page-btn');
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImage = document.getElementById('lightboxImage');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+            const lightboxClose = document.getElementById('lightboxClose');
+            const loadMoreBtn = document.querySelector('.load-more-btn');
+            
+            let currentFilter = 'all';
+            let currentPage = 1;
+            
+            // Filter functionality
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Update active button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+                    
+                    // Get filter value
+                    currentFilter = button.getAttribute('data-filter');
+                    
+                    // Filter items
+                    const items = galleryGrid.querySelectorAll('.gallery-item');
+                    items.forEach(item => {
+                        const category = item.getAttribute('data-category');
+                        
+                        if (currentFilter === 'all' || category === currentFilter) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'translateY(0)';
+                            }, 100);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                    
+                    // Reset to first page
+                    currentPage = 1;
+                    updatePagination();
+                });
+            });
+            
+            // Pagination functionality
+            pageButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Update active button
+                    pageButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+                    
+                    // Update current page
+                    currentPage = parseInt(button.textContent);
+                    
+                    // Show appropriate items
+                    const items = galleryGrid.querySelectorAll('.gallery-item');
+                    const itemsPerPage = 9;
+                    const startIndex = (currentPage - 1) * itemsPerPage;
+                    const endIndex = startIndex + itemsPerPage;
+                    
+                    items.forEach((item, index) => {
+                        const category = item.getAttribute('data-category');
+                        const shouldShow = (currentFilter === 'all' || category === currentFilter) && 
+                                          index >= startIndex && index < endIndex;
+                        
+                        if (shouldShow) {
+                            item.style.display = 'block';
+                            setTimeout(() => {
+                                item.style.opacity = '1';
+                                item.style.transform = 'translateY(0)';
+                            }, 100);
+                        } else {
+                            item.style.opacity = '0';
+                            item.style.transform = 'translateY(20px)';
+                            setTimeout(() => {
+                                item.style.display = 'none';
+                            }, 300);
+                        }
+                    });
+                });
+            });
+            
+            // Update pagination display
+            function updatePagination() {
+                const items = Array.from(galleryGrid.querySelectorAll('.gallery-item')).filter(item => {
+                    const category = item.getAttribute('data-category');
+                    return currentFilter === 'all' || category === currentFilter;
+                });
+                
+                const totalPages = Math.ceil(items.length / 9);
+                
+                // Hide/show pagination buttons
+                pageButtons.forEach((button, index) => {
+                    if (index < totalPages) {
+                        button.style.display = 'flex';
+                        button.textContent = index + 1;
+                    } else {
+                        button.style.display = 'none';
+                    }
+                });
+            }
+            
+            // Lightbox functionality
+            galleryGrid.querySelectorAll('.gallery-item').forEach(item => {
+                item.addEventListener('click', () => {
+                    const img = item.querySelector('.gallery-item-image');
+                    const title = item.querySelector('.gallery-item-title').textContent;
+                    const category = item.querySelector('.gallery-item-category').textContent;
+                    
+                    lightboxImage.src = img.src;
+                    lightboxImage.alt = img.alt;
+                    lightboxCaption.textContent = `${category} - ${title}`;
+                    
+                    lightbox.style.display = 'flex';
+                    document.body.style.overflow = 'hidden';
+                    
+                    // Add fade-in animation
+                    setTimeout(() => {
+                        lightbox.style.opacity = '1';
+                    }, 10);
+                });
+            });
+            
+            // Close lightbox
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+            
+            function closeLightbox() {
+                lightbox.style.opacity = '0';
+                setTimeout(() => {
+                    lightbox.style.display = 'none';
+                    document.body.style.overflow = '';
+                }, 300);
+            }
+            
+            // Close lightbox on escape key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && lightbox.style.display === 'flex') {
+                    closeLightbox();
+                }
+            });
+            
+            // Load more functionality
+            loadMoreBtn.addEventListener('click', () => {
+                // Create loading effect
+                loadMoreBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Loading...';
+                loadMoreBtn.disabled = true;
+                
+                // Simulate loading delay
+                setTimeout(() => {
+                    // Add more items (in a real app, you would fetch from server)
+                    const newItems = [
+                        {
+                            category: 'prophetic',
+                            title: 'Divine Vision',
+                            description: 'Seeing beyond the natural into the realm of the spirit.',
+                            img: 'IMG_20251222_125510.jpg'
+                        },
+                        {
+                            category: 'spiritual',
+                            title: 'Mentorship Moment',
+                            description: 'Imparting wisdom to the next generation of leaders.',
+                            img: 'IMG_20251222_125630.jpg'
+                        },
+                        {
+                            category: 'family',
+                            title: 'Celebration Time',
+                            description: 'Joyful gatherings filled with love and laughter.',
+                            img: 'IMG_20251222_125737.jpg'
+                        }
+                    ];
+                    
+                    // Add new items to gallery
+                    newItems.forEach(itemData => {
+                        const newItem = document.createElement('div');
+                        newItem.className = 'gallery-item';
+                        newItem.setAttribute('data-category', itemData.category);
+                        
+                        newItem.innerHTML = `
+                            <img src="${itemData.img}" alt="${itemData.title}" class="gallery-item-image">
+                            <div class="gallery-item-icon">
+                                <i class="fas fa-expand-alt"></i>
+                            </div>
+                            <div class="gallery-item-overlay">
+                                <span class="gallery-item-category">${itemData.category === 'prophetic' ? 'Prophetic Ministry' : 
+                                    itemData.category === 'spiritual' ? 'Spiritual Guidance' :
+                                    itemData.category === 'family' ? 'Family Moments' : 'Worship & Prayer'}</span>
+                                <h3 class="gallery-item-title">${itemData.title}</h3>
+                                <p class="gallery-item-description">${itemData.description}</p>
+                            </div>
+                        `;
+                        
+                        galleryGrid.appendChild(newItem);
+                        
+                        // Add click event for new item
+                        newItem.addEventListener('click', () => {
+                            const img = newItem.querySelector('.gallery-item-image');
+                            const title = newItem.querySelector('.gallery-item-title').textContent;
+                            const category = newItem.querySelector('.gallery-item-category').textContent;
+                            
+                            lightboxImage.src = img.src;
+                            lightboxImage.alt = img.alt;
+                            lightboxCaption.textContent = `${category} - ${title}`;
+                            
+                            lightbox.style.display = 'flex';
+                            document.body.style.overflow = 'hidden';
+                            
+                            setTimeout(() => {
+                                lightbox.style.opacity = '1';
+                            }, 10);
+                        });
+                    });
+                    
+                    // Reset load more button
+                    loadMoreBtn.innerHTML = '<i class="fas fa-plus"></i> Load More Memories';
+                    loadMoreBtn.disabled = false;
+                    
+                    // Update pagination
+                    updatePagination();
+                    
+                    // Show success message
+                    showNotification('More memories loaded successfully!');
+                }, 1500);
+            });
+            
+            // Show notification
+            function showNotification(message) {
+                const notification = document.createElement('div');
+                notification.className = 'gallery-notification';
+                notification.textContent = message;
+                notification.style.cssText = `
+                    position: fixed;
+                    bottom: 100px;
+                    right: 20px;
+                    background: linear-gradient(135deg, var(--primary-gold), #FFC107);
+                    color: var(--deep-blue);
+                    padding: 15px 25px;
+                    border-radius: 10px;
+                    font-weight: 600;
+                    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3);
+                    z-index: 1000;
+                    animation: fadeIn 0.3s ease;
+                `;
+                
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.style.opacity = '0';
+                    notification.style.transform = 'translateY(20px)';
+                    setTimeout(() => {
+                        document.body.removeChild(notification);
+                    }, 300);
+                }, 3000);
+            }
+            
+            // Initialize pagination
+            updatePagination();
+        }
+        
+        // Mobile Navigation
+        function initializeMobileNavigation() {
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navLinks = document.getElementById('navLinks');
+            const navOverlay = document.getElementById('navOverlay');
+            
+            function toggleMobileMenu() {
+                mobileMenuBtn.classList.toggle('active');
+                navLinks.classList.toggle('active');
+                navOverlay.classList.toggle('active');
+                document.body.style.overflow = navLinks.classList.contains('active') ? 'hidden' : '';
+            }
+            
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            navOverlay.addEventListener('click', toggleMobileMenu);
+            
+            // Close mobile menu when clicking on a link
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navLinks.classList.contains('active')) {
+                        toggleMobileMenu();
+                    }
+                });
+            });
+            
+            // Close on escape key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+                    toggleMobileMenu();
+                }
+            });
+        }
+        
+        // Countdown Timer
+        function initializeCountdown() {
+            const targetDate = new Date('December 24, 2025 00:00:00').getTime();
+            const daysElement = document.getElementById('days');
+            const hoursElement = document.getElementById('hours');
+            const minutesElement = document.getElementById('minutes');
+            const secondsElement = document.getElementById('seconds');
+            const messageTitle = document.getElementById('messageTitle');
+            const messageText = document.getElementById('messageText');
+            
+            // Countdown messages
+            const messages = [
+                { days: 60, title: "Two Months to Jubilee", text: "The countdown to your year of Jubilee has begun! May these 60 days be filled with divine preparation and heavenly downloads." },
+                { days: 30, title: "One Month Remains", text: "30 days until your birthday! This month is your divine setup for the incredible year ahead. Expect supernatural alignments." },
+                { days: 14, title: "Two Weeks of Glory", text: "Just 14 days remain! This is a season of double portion preparation. May you receive double revelation and anointing." },
+                { days: 7, title: "Final Week", text: "One week until Jubilee! The fire of God is purifying and preparing you for breakthrough. Your spiritual senses are being heightened." },
+                { days: 3, title: "Three Days of Consecration", text: "The trumpet of Jubilee sounds in 3 days! Prepare for debt cancellation, restoration, and divine release." },
+                { days: 1, title: "Birthday Eve", text: "Tomorrow is your day! May angels minister to you tonight with dreams and visions of your Jubilee year." },
+                { days: 0, title: "🎉 HAPPY JUBILEE BIRTHDAY! 🎉", text: "IT'S HERE! Your year of Jubilee has begun! Every promise is yes, every prophetic word finds fulfillment. Walk in double portion all year!" }
+            ];
+            
+            const updateCountdown = () => {
+                const now = new Date().getTime();
+                const timeRemaining = targetDate - now;
+                
+                if (timeRemaining < 0) {
+                    // Birthday has arrived
+                    daysElement.textContent = "00";
+                    hoursElement.textContent = "00";
+                    minutesElement.textContent = "00";
+                    secondsElement.textContent = "00";
+                    
+                    messageTitle.textContent = "🎉 HAPPY JUBILEE BIRTHDAY! 🎉";
+                    messageText.textContent = "Your year of Jubilee has begun! Every promise is yes, every prophetic word finds fulfillment. Walk in double portion all year!";
+                    
+                    // Add celebration effect
+                    document.querySelector('.countdown-container').style.animation = "pulse 2s infinite";
+                    return;
+                }
+                
+                // Calculate time units
+                const days = Math.floor(timeRemaining / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((timeRemaining % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((timeRemaining % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((timeRemaining % (1000 * 60)) / 1000);
+                
+                // Update display
+                daysElement.textContent = days.toString().padStart(2, '0');
+                hoursElement.textContent = hours.toString().padStart(2, '0');
+                minutesElement.textContent = minutes.toString().padStart(2, '0');
+                secondsElement.textContent = seconds.toString().padStart(2, '0');
+                
+                // Update message
+                let currentMessage = messages[0];
+                for (const msg of messages) {
+                    if (days <= msg.days) {
+                        currentMessage = msg;
+                        break;
+                    }
+                }
+                
+                messageTitle.textContent = currentMessage.title;
+                messageText.textContent = currentMessage.text;
+                
+                // Add pulse animation to seconds
+                secondsElement.style.animation = 'none';
+                setTimeout(() => {
+                    secondsElement.style.animation = 'gentleGlow 1s ease';
+                }, 10);
+            };
+            
+            // Initial update
+            updateCountdown();
+            
+            // Update every second
+            setInterval(updateCountdown, 1000);
+        }
+        
+        // Smooth scrolling for navigation
+        function initializeSmoothScroll() {
+            document.querySelectorAll('.nav-link, .cta-button, #scrollIndicator').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    if (this.getAttribute('href') && this.getAttribute('href').startsWith('#')) {
+                        e.preventDefault();
+                        const targetId = this.getAttribute('href');
+                        const targetElement = document.querySelector(targetId);
+                        
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 80,
+                                behavior: 'smooth'
+                            });
+                        }
+                    } else if (this.id === 'scrollIndicator') {
+                        e.preventDefault();
+                        document.querySelector('#countdown').scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+        
+        // Initialize scroll animations
+        function initializeScrollAnimations() {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                        
+                        if (entry.target.classList.contains('gallery-item')) {
+                            entry.target.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                        }
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+            
+            // Observe elements
+            document.querySelectorAll('.gallery-item, .quote-card, .time-card').forEach(element => {
+                element.style.opacity = '0';
+                element.style.transform = 'translateY(30px)';
+                observer.observe(element);
+            });
+        }
+        
+        // Music player
+        function initializeMusicPlayer() {
+            const musicToggle = document.getElementById('musicToggle');
+            const backgroundMusic = document.getElementById('backgroundMusic');
+            let isPlaying = false;
+            
+            backgroundMusic.muted = true;
+            
+            musicToggle.addEventListener('click', () => {
+                if (isPlaying) {
+                    backgroundMusic.pause();
+                    musicToggle.classList.remove('active');
+                    musicToggle.innerHTML = '<i class="fas fa-music"></i>';
+                } else {
+                    backgroundMusic.play();
+                    musicToggle.classList.add('active');
+                    musicToggle.innerHTML = '<i class="fas fa-pause"></i>';
+                }
+                isPlaying = !isPlaying;
+            });
+            
+            // Mute/unmute on second click
+            let clickCount = 0;
+            musicToggle.addEventListener('click', () => {
+                if (musicToggle.classList.contains('active')) {
+                    clickCount++;
+                    if (clickCount === 2) {
+                        backgroundMusic.muted = !backgroundMusic.muted;
+                        clickCount = 0;
+                        musicToggle.innerHTML = backgroundMusic.muted ? 
+                            '<i class="fas fa-volume-mute"></i>' : 
+                            '<i class="fas fa-volume-up"></i>';
+                        setTimeout(() => {
+                            musicToggle.innerHTML = '<i class="fas fa-pause"></i>';
+                        }, 1000);
+                    }
+                }
+            });
+        }
+        
+        // Hero section responsiveness
+        function optimizeHeroSection() {
+            const heroSection = document.getElementById('hero');
+            const heroTitle = document.querySelector('.hero-title');
+            const heroSubtitle = document.querySelector('.hero-subtitle');
+            
+            // Adjust hero section height based on content
+            function adjustHeroHeight() {
+                const isMobile = window.innerWidth <= 768;
+                const isLandscape = window.innerHeight <= 600 && window.innerWidth > window.innerHeight;
+                
+                if (isLandscape) {
+                    heroSection.style.minHeight = '120vh';
+                    heroSection.style.paddingTop = '100px';
+                } else if (isMobile) {
+                    heroSection.style.minHeight = '100vh';
+                    heroSection.style.paddingTop = '80px';
+                } else {
+                    heroSection.style.minHeight = '100vh';
+                }
+                
+                // Adjust font sizes for very small screens
+                if (window.innerWidth <= 320) {
+                    heroTitle.style.fontSize = '1.8rem';
+                    heroTitle.querySelector('span').style.fontSize = '1.3rem';
+                }
+            }
+            
+            // Initial adjustment
+            adjustHeroHeight();
+            
+            // Adjust on resize
+            window.addEventListener('resize', adjustHeroHeight);
+            window.addEventListener('orientationchange', adjustHeroHeight);
+        }
+        
+        // Initialize everything
+        document.addEventListener('DOMContentLoaded', () => {
+            createBackgroundAnimation();
+            initializeMobileNavigation();
+            initializeCountdown();
+            initializeSmoothScroll();
+            initializeScrollAnimations();
+            initializeMusicPlayer();
+            optimizeHeroSection();
+            initializeGallery();
+            
+            // Hero text animation
+            setTimeout(() => {
+                document.querySelector('.hero-title').style.animation = 'fadeInUp 1.5s ease forwards';
+                document.querySelector('.hero-subtitle').style.animation = 'fadeInUp 1.5s ease forwards 0.3s';
+                document.querySelector('.hero-cta').style.animation = 'fadeInUp 1.5s ease forwards 0.6s';
+            }, 300);
+        });
+        
+        // Handle image loading errors
+        window.addEventListener('load', () => {
+            document.querySelectorAll('img').forEach(img => {
+                img.addEventListener('error', function() {
+                    this.src = 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJyZ2JhKDEwLCAyNSwgNDksIDAuMSkiLz48cGF0aCBkPSJNMjUgMjVMNzUgNzVNMjUgNzVMNzUgMjUiIHN0cm9rZT0iI0ZGREMwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNTAiIHk9IjUwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNGRkRDMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGR5PSIwLjNlbSI+SW1hZ2UgTm90IEZvdW5kPC90ZXh0Pjwvc3ZnPg==';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
